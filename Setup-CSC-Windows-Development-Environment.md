@@ -1,6 +1,6 @@
 To be able to build the windows wallet you need to setup and configure a C++ development environment first. The wallet is developed with Qt and uses the MinGW compiler on windows.
 
--- Install MSYS2
+# Install MSYS2
 The following description comes from https://wiki.qt.io/MSYS2:
 1. download and install msys2 from: https://msys2.github.io/
 2. execute commands to install the necesarry packages:
@@ -12,5 +12,5 @@ pacman -Su
 pacman -S base-devel git mercurial cvs wget p7zip
 pacman -S perl ruby python2 mingw-w64-i686-toolchain mingw-w64-x86_64-toolchain
 
--- Install Qt 5 32 and 64 bit versions
+# Install Qt 5 32 and 64 bit versions
 pacman -S mingw-w64-i686-qt-creator mingw-w64-x86_64-qt-creator
