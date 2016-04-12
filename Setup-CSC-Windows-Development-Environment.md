@@ -27,7 +27,7 @@ cd openssl-1.0.2g
 ./Configure no-zlib no-dso no-krb5 no-camellia no-capieng no-cast no-dtls1 no-gost no-gmp no-heartbeats no-idea no-jpake no-md2 no-mdc2 no-rc5 no-rdrand no-rfc3779 no-rsax no-sctp no-seed no-whirlpool mingw  
 make depend  
 make  
-cd ..'  
+cd ..`  
 
 -- Berkeley DB
 wget http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz
