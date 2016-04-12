@@ -4,8 +4,8 @@ To be able to build the windows wallet you need to setup and configure a C++ dev
 The following description comes from https://wiki.qt.io/MSYS2:  
 1. download and install msys2 from: https://msys2.github.io/  
 2. execute commands to install the necesarry packages:  
-``pacman -Sy  
-``pacman --needed -S bash pacman pacman-mirrors msys2-runtime  
+`pacman -Sy`
+`pacman --needed -S bash pacman pacman-mirrors msys2-runtime`
 [exit] -> Close the msys2 terminal window instead of using the exit command  
 ``pacman -Su  
 [exit] -> Close the msys2 terminal window instead of using the exit command  
