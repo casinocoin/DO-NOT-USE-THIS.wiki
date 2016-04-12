@@ -18,7 +18,7 @@ The following description comes from https://wiki.qt.io/MSYS2:
 ## Dependencies  
 Start MSYS32 shell  
 `mkdir /usr/src/deps32`  
-`cd /usr/src/deps32'  
+`cd /usr/src/deps32`  
 
 ### OpenSSL  
 `wget https://www.openssl.org/source/openssl-1.0.2g.tar.gz`  
