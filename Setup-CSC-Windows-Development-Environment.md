@@ -115,3 +115,12 @@ make TARGET_OS=OS_WINDOWS_CROSSCOMPILE libleveldb.a libmemenv.a
 cd ../..
 make release
 ```
+
+### Create deployment
+```
+cd release
+windeployqt casinocoin-qt.exe
+cp /usr/src/deps32/boost_1_60_0/stage/lib/libboost*.dll .
+cp /mingw32/bin/libpcre16-0.dll /mingw32/bin/zlib1.dll /mingw32/bin/libharfbuzz-0.dll /mingw32/bin/libpng16-16.dll /mingw32/bin/libicudt56.dll /mingw32/bin/libfreetype-6.dll .
+cp /mingw32/bin/libglib-2.0-0.dll /mingw32/bin/libbz2-1.dll /mingw32/bin/libintl-8.dll /mingw32/bin/libpcre-1.dll /mingw32/bin/libiconv-2.dll .
+```
