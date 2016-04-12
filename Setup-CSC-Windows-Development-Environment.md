@@ -119,6 +119,7 @@ make release
 ### Create deployment
 ```
 cd release
+rm qrc_bitcoin.cpp
 windeployqt casinocoin-qt.exe
 cp /usr/src/deps32/boost_1_60_0/stage/lib/libboost*.dll .
 cp /mingw32/bin/libpcre16-0.dll /mingw32/bin/zlib1.dll /mingw32/bin/libharfbuzz-0.dll /mingw32/bin/libpng16-16.dll /mingw32/bin/libicudt56.dll /mingw32/bin/libfreetype-6.dll .
