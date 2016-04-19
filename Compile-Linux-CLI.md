@@ -1,9 +1,15 @@
-## Dependencies  
+## Configure Ubuntu 14  
 ```
 sudo apt-get install build-essential p7zip-full git
+sudo apt-get install software-properties-common
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+sudo apt-get update
+sudo apt-get install gcc-5 g++-5
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-5 60 --slave /usr/bin/g++ g++ /usr/bin/g++-5
 mkdir $HOME/deps
 cd deps
 ```
+## Dependencies  
 ### OpenSSL
 ```
 wget https://www.openssl.org/source/openssl-1.0.2g.tar.gz
@@ -16,9 +22,9 @@ cd ..
 ```
 ### Berkeley DB
 ```
-wget http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz
-tar xvfz db-4.8.30.NC.tar.gz
-cd db-4.8.30.NC/build_unix 
+wget http://download.oracle.com/berkeley-db/db-5.1.29.NC.tar.gz
+tar xvfz db-5.1.29.NC.tar.gz
+cd db-5.1.29.NC/build_unix 
 ../dist/configure --enable-cxx --disable-shared --disable-replication --disable-atomicsupport
 make
 cd ../..
