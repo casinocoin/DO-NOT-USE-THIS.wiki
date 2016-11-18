@@ -65,14 +65,12 @@ cd qrencode-3.4.4
 make  
 cd ..
 ```
-### Build Binary
+## Build Binary
 ```
 cd $HOME
 git clone https://github.com/casinocoin/casinocoin.git
 cd casinocoin/src/leveldb
 make libleveldb.a libmemenv.a
 cd ..
-export DEPS_PATH=/home/ubuntu/deps (change this to your own used deps folder path)
-export BOOST_LIB_SUFFIX=-mt
 make -f makefile.unix
 strip casinocoind
