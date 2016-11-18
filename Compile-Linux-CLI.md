@@ -9,6 +9,13 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-5 60 --slave /u
 mkdir $HOME/deps
 cd deps
 ```
+## Configure Ubuntu 16  
+```
+sudo apt-get install build-essential p7zip-full git
+sudo apt-get install software-properties-common
+mkdir $HOME/deps
+cd deps
+```
 ## Dependencies  
 ### OpenSSL
 ```
@@ -65,4 +72,7 @@ git clone https://github.com/casinocoin/casinocoin.git
 cd casinocoin/src/leveldb
 make libleveldb.a libmemenv.a
 cd ..
+export DEPS_PATH=/home/ubuntu/deps (change this to your own used deps folder path)
+export BOOST_LIB_SUFFIX=-mt
 make -f makefile.unix
+strip casinocoind
